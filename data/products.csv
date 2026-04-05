@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,cost
+1,Latte,Beverage,4.5,2.0
+2,Cappuccino,Beverage,4.0,1.8
+3,Espresso,Beverage,3.0,1.2
+4,Mocha,Beverage,4.8,2.2
+5,Cold Brew,Beverage,5.0,2.5
+6,Frappuccino,Beverage,5.5,2.8
+7,Sandwich,Food,6.0,3.5
+8,Croissant,Food,3.5,1.5
+9,Muffin,Food,3.0,1.2
+10,Tea,Beverage,2.5,1.0
